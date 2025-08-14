@@ -109,10 +109,12 @@ mvn javafx:run
 - Or open in IntelliJ/Eclipse and run Main.java.
 
 ---
-## 📸 Example Output
+## 📸 Sample Video
 Below is an example of JavaFx Crud Application (With All features Covered):
 
 
+
+https://github.com/user-attachments/assets/62820b02-aeee-41ce-bd3b-072dddcb32d1
 
 
 
